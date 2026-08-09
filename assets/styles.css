@@ -1,0 +1,617 @@
+/* =========================================================
+   AI KNOWLEDGE BASE ASSISTANT
+   Clean Modern Theme - High Contrast & Readability
+   ========================================================= */
+
+/* =========================================================
+   MAIN APPLICATION TITLE - Custom Styling
+   ========================================================= */
+
+/* Main application title */
+.main-title {
+    font-size: 2.8rem !important;
+    font-weight: 800 !important;
+    color: #14213D !important;
+    letter-spacing: -1px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.title-brain {
+    font-size: 3.1rem !important;
+    filter: none !important;
+    color: initial !important;
+    -webkit-text-fill-color: initial !important;
+}
+
+/* =========================================================
+   GLOBAL STYLES
+   ========================================================= */
+
+.stApp {
+    background: linear-gradient(135deg, #f8fafc 0%, #eef2f7 100%);
+}
+
+/* Main content */
+.main .block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* =========================================================
+   TYPOGRAPHY - Enhanced Readability
+   ========================================================= */
+
+h1, h2, h3, h4, h5, h6 {
+    color: #0a1628 !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em;
+}
+
+h1 {
+    font-size: 2.8rem !important;
+    background: linear-gradient(135deg, #0a1628 0%, #1a365d 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+h2 {
+    font-size: 1.8rem !important;
+    color: #1a365d !important;
+}
+
+h3 {
+    font-size: 1.4rem !important;
+    color: #2d3748 !important;
+}
+
+p, label, .stMarkdown {
+    color: #2d3748 !important;
+    font-size: 1rem !important;
+    line-height: 1.7 !important;
+}
+
+/* =========================================================
+   SIDEBAR - Clean Dark Theme
+   ========================================================= */
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0a1628 0%, #1a365d 100%);
+    border-right: none;
+    padding: 1.5rem 0;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] .stMarkdown {
+    color: #e2e8f0 !important;
+    -webkit-text-fill-color: #e2e8f0 !important;
+}
+
+[data-testid="stSidebar"] .stCaption {
+    color: #94a3b8 !important;
+}
+
+[data-testid="stSidebar"] hr {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-testid="stSidebar"] [data-testid="stMetric"] {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+[data-testid="stSidebar"] [data-testid="stMetricLabel"] {
+    color: #94a3b8 !important;
+    font-size: 0.85rem !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stMetricValue"] {
+    color: #ffffff !important;
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+}
+
+/* =========================================================
+   UPLOAD AREA - FIXED! High Contrast & Readable
+   ========================================================= */
+
+[data-testid="stFileUploader"] {
+    background: #ffffff !important;
+    border: 2px dashed #cbd5e1 !important;
+    border-radius: 16px !important;
+    padding: 2rem 1.5rem !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06) !important;
+    transition: all 0.3s ease !important;
+}
+
+[data-testid="stFileUploader"]:hover {
+    border-color: #3182ce !important;
+    box-shadow: 0 6px 28px rgba(49, 130, 206, 0.12) !important;
+    transform: translateY(-2px);
+}
+
+/* Uploader text - FIXED */
+[data-testid="stFileUploader"] label {
+    color: #1a202c !important;
+    font-weight: 700 !important;
+    font-size: 1.1rem !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #1a202c !important;
+}
+
+[data-testid="stFileUploader"] .stMarkdown {
+    color: #2d3748 !important;
+    -webkit-text-fill-color: #2d3748 !important;
+}
+
+[data-testid="stFileUploader"] small,
+[data-testid="stFileUploader"] .stCaption {
+    color: #4a5568 !important;
+    font-size: 0.9rem !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #4a5568 !important;
+}
+
+/* Upload button */
+[data-testid="stFileUploader"] button {
+    background: #3182ce !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 0.6rem 1.8rem !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 2px 8px rgba(49, 130, 206, 0.25) !important;
+}
+
+[data-testid="stFileUploader"] button * {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+[data-testid="stFileUploader"] button:hover {
+    background: #2b6cb0 !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(49, 130, 206, 0.35) !important;
+}
+
+/* File names after upload */
+[data-testid="stFileUploaderFileName"] {
+    color: #1a202c !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #1a202c !important;
+}
+
+/* Upload area icons */
+[data-testid="stFileUploader"] svg {
+    color: #3182ce !important;
+    opacity: 1 !important;
+}
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.stButton > button {
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    padding: 0.6rem 1.8rem !important;
+    transition: all 0.3s ease !important;
+}
+
+/* Primary button - Process Documents */
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #3182ce 0%, #2b6cb0 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+    box-shadow: 0 4px 14px rgba(49, 130, 206, 0.3) !important;
+}
+
+.stButton > button[kind="primary"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(49, 130, 206, 0.4) !important;
+}
+
+.stButton > button[kind="primary"]:active {
+    transform: translateY(0px);
+}
+
+/* Secondary button - Clear */
+.stButton > button[kind="secondary"] {
+    background: #edf2f7 !important;
+    color: #2d3748 !important;
+    border: 1px solid #e2e8f0 !important;
+}
+
+.stButton > button[kind="secondary"]:hover {
+    background: #e2e8f0 !important;
+    border-color: #cbd5e1 !important;
+}
+
+/* =========================================================
+   CHAT MESSAGES
+   ========================================================= */
+
+[data-testid="stChatMessage"] {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+[data-testid="stChatMessage"][role="user"] {
+    background: linear-gradient(135deg, #ebf8ff 0%, #bee3f8 100%);
+    border: 1px solid #90cdf4;
+}
+
+[data-testid="stChatMessage"][role="assistant"] {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+}
+
+[data-testid="stChatMessage"] p {
+    color: #1a202c !important;
+    font-size: 1rem !important;
+    line-height: 1.8 !important;
+}
+
+/* =========================================================
+   CHAT INPUT
+   ========================================================= */
+
+[data-testid="stChatInput"] {
+    background: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 0.2rem 1rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    transition: all 0.3s ease;
+}
+
+[data-testid="stChatInput"]:focus-within {
+    border-color: #3182ce;
+    box-shadow: 0 4px 20px rgba(49, 130, 206, 0.12);
+}
+
+[data-testid="stChatInput"] input {
+    color: #1a202c !important;
+    font-size: 1rem !important;
+}
+
+[data-testid="stChatInput"] input::placeholder {
+    color: #a0aec0 !important;
+}
+
+/* =========================================================
+   STATUS / ALERTS
+   ========================================================= */
+
+[data-testid="stAlert"] {
+    border-radius: 12px !important;
+    padding: 1rem 1.2rem !important;
+    font-weight: 500 !important;
+}
+
+[data-testid="stAlert"] .stMarkdown {
+    color: inherit !important;
+}
+
+/* Success alert */
+[data-testid="stAlert"][data-baseweb="notification"]:has(.stAlertIcon) {
+    background: #f0fff4 !important;
+    border: 1px solid #48bb78 !important;
+    color: #22543d !important;
+}
+
+/* Info alert */
+[data-testid="stAlert"][data-baseweb="notification"]:has(.stAlertIcon) {
+    background: #ebf8ff !important;
+    border: 1px solid #63b3ed !important;
+    color: #2a4365 !important;
+}
+
+/* Warning alert */
+[data-testid="stAlert"][data-baseweb="notification"]:has(.stAlertIcon) {
+    background: #fffbeb !important;
+    border: 1px solid #f6ad55 !important;
+    color: #7b341e !important;
+}
+
+/* Error alert */
+[data-testid="stAlert"][data-baseweb="notification"]:has(.stAlertIcon) {
+    background: #fff5f5 !important;
+    border: 1px solid #fc8181 !important;
+    color: #742a2a !important;
+}
+
+/* =========================================================
+   EXPANDERS
+   ========================================================= */
+
+[data-testid="stExpander"] {
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    background: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+}
+
+.streamlit-expanderHeader {
+    background: #f7fafc !important;
+    border-radius: 11px !important;
+    color: #2d3748 !important;
+    font-weight: 600 !important;
+    padding: 0.8rem 1.2rem !important;
+}
+
+.streamlit-expanderHeader:hover {
+    background: #edf2f7 !important;
+}
+
+.streamlit-expanderContent {
+    background: #ffffff !important;
+    padding: 1rem 1.2rem !important;
+}
+
+/* =========================================================
+   METRICS
+   ========================================================= */
+
+[data-testid="stMetric"] {
+    background: #ffffff;
+    padding: 1.2rem;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: all 0.3s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #4a5568 !important;
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #1a202c !important;
+    font-size: 1.8rem !important;
+    font-weight: 700 !important;
+}
+
+/* =========================================================
+   PROGRESS BAR
+   ========================================================= */
+
+[data-testid="stProgress"] {
+    background: #edf2f7;
+    border-radius: 12px;
+    height: 8px !important;
+}
+
+[data-testid="stProgress"] > div {
+    background: linear-gradient(90deg, #3182ce 0%, #2b6cb0 100%);
+    border-radius: 12px;
+    height: 8px !important;
+}
+
+/* =========================================================
+   DIVIDERS
+   ========================================================= */
+
+hr {
+    margin: 1.5rem 0;
+    border: 0;
+    border-top: 2px solid #e2e8f0;
+}
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}
+
+/* =========================================================
+   RESPONSIVE FIXES
+   ========================================================= */
+
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2rem !important;
+        gap: 10px;
+    }
+    
+    .title-brain {
+        font-size: 2.2rem !important;
+    }
+    
+    h1 {
+        font-size: 2rem !important;
+    }
+    
+    [data-testid="stFileUploader"] {
+        padding: 1rem !important;
+    }
+    
+    [data-testid="stChatMessage"] {
+        padding: 0.8rem 1rem !important;
+    }
+}
+
+/* =========================================================
+   ADDITIONAL UI POLISH
+   ========================================================= */
+
+/* Info boxes */
+.stInfo, .stSuccess, .stWarning, .stError {
+    border-radius: 12px !important;
+    padding: 1rem 1.2rem !important;
+}
+
+/* Checkbox styling */
+[data-testid="stCheckbox"] label {
+    color: #2d3748 !important;
+    font-weight: 500 !important;
+}
+
+/* Selectbox styling */
+[data-testid="stSelectbox"] label {
+    color: #2d3748 !important;
+    font-weight: 500 !important;
+}
+
+/* Text input labels */
+[data-testid="stTextInput"] label {
+    color: #2d3748 !important;
+    font-weight: 500 !important;
+}
+
+/* Number input labels */
+[data-testid="stNumberInput"] label {
+    color: #2d3748 !important;
+    font-weight: 500 !important;
+}
+
+/* =========================================================
+   SIDEBAR SPECIFIC FIXES
+   ========================================================= */
+
+[data-testid="stSidebar"] .stButton > button {
+    width: 100% !important;
+}
+
+[data-testid="stSidebar"] .stButton > button[kind="secondary"] {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #e2e8f0 !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+[data-testid="stSidebar"] .stButton > button[kind="secondary"]:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stFileUploader"] {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stFileUploader"] label {
+    color: #e2e8f0 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stFileUploader"] small {
+    color: #94a3b8 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button {
+    background: #3182ce !important;
+}
+
+/* =========================================================
+   CODE BLOCKS
+   ========================================================= */
+
+.stCodeBlock {
+    background: #1a202c !important;
+    border-radius: 12px !important;
+    padding: 1rem !important;
+}
+
+/* =========================================================
+   TABLES
+   ========================================================= */
+
+.stTable {
+    border-radius: 12px !important;
+    overflow: hidden !important;
+}
+
+.stTable table {
+    border-collapse: collapse !important;
+}
+
+.stTable th {
+    background: #f7fafc !important;
+    color: #1a202c !important;
+    font-weight: 600 !important;
+    padding: 0.8rem 1rem !important;
+}
+
+.stTable td {
+    padding: 0.6rem 1rem !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+}
+
+/* =========================================================
+   ANIMATIONS
+   ========================================================= */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+[data-testid="stChatMessage"] {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* =========================================================
+   LOADING SPINNER
+   ========================================================= */
+
+[data-testid="stSpinner"] {
+    border-color: #3182ce !important;
+}
+
+/* =========================================================
+   TOOLTIPS
+   ========================================================= */
+
+[data-testid="stTooltipIcon"] {
+    color: #94a3b8 !important;
+}
+
+[data-testid="stTooltipIcon"]:hover {
+    color: #3182ce !important;
+}

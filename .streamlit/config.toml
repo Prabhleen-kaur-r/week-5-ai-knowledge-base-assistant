@@ -1,0 +1,21 @@
+[theme]
+primaryColor = "#3182ce"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1a202c"
+font = "sans serif"
+
+[server]
+maxUploadSize = 10
+enableXsrfProtection = true
+enableCORS = true
+maxMessageSize = 100
+
+[browser]
+gatherUsageStats = false
+
+[runner]
+magicEnabled = false
+
+[global]
+sections = ["theme", "server", "browser", "runner", "global"]
